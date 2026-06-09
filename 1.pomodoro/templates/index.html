@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ポモドーロタイマー</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="timer-card" aria-label="ポモドーロタイマー">
+        <header class="card-header">
+          <h1>ポモドーロタイマー</h1>
+          <div class="window-actions" aria-hidden="true">
+            <span>−</span>
+            <span>□</span>
+            <span>×</span>
+          </div>
+        </header>
+
+        <p class="mode-label">作業中</p>
+
+        <div class="ring-wrap" role="img" aria-label="25分タイマー進捗">
+          <div class="ring">
+            <div class="ring-inner">
+              <span class="time-value">25:00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary">開始</button>
+          <button type="button" class="btn btn-secondary">リセット</button>
+        </div>
+
+        <section class="progress-card" aria-label="今日の進捗">
+          <h2>今日の進捗</h2>
+          <div class="progress-grid">
+            <div class="progress-item">
+              <p class="progress-value">4</p>
+              <p class="progress-label">完了</p>
+            </div>
+            <div class="progress-item">
+              <p class="progress-value">1時間40分</p>
+              <p class="progress-label">集中時間</p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,198 @@
+:root {
+  --bg-start: #6662cf;
+  --bg-end: #5f54be;
+  --card-bg: #ececf3;
+  --panel-bg: #d9d9e8;
+  --text-main: #30313a;
+  --text-sub: #646578;
+  --accent: #6a75e4;
+  --accent-deep: #6158bf;
+  --ring-track: #dcdeeb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "M PLUS 1p", sans-serif;
+  color: var(--text-main);
+  background: radial-gradient(circle at 10% 10%, #7e7cf4 0%, transparent 38%),
+    linear-gradient(150deg, var(--bg-start), var(--bg-end));
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+}
+
+.timer-card {
+  width: min(100%, 400px);
+  border-radius: 20px;
+  padding: 1.6rem 1.6rem 1.4rem;
+  background: var(--card-bg);
+  box-shadow: 0 14px 32px rgba(55, 52, 103, 0.28);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2.1rem;
+}
+
+.card-header h1 {
+  margin: 0;
+  font-size: clamp(1.25rem, 2vw, 1.9rem);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.window-actions {
+  display: flex;
+  gap: 1.2rem;
+  color: #6d6f80;
+  font-size: 0.95rem;
+}
+
+.mode-label {
+  margin: 0;
+  text-align: center;
+  color: var(--text-sub);
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+
+.ring-wrap {
+  display: grid;
+  place-items: center;
+  margin: 1.4rem 0 1.9rem;
+}
+
+.ring {
+  width: min(65vw, 200px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: conic-gradient(var(--accent) 0deg 250deg, var(--ring-track) 250deg 360deg);
+  display: grid;
+  place-items: center;
+}
+
+.ring-inner {
+  width: calc(100% - 38px);
+  height: calc(100% - 38px);
+  border-radius: 50%;
+  background: var(--card-bg);
+  display: grid;
+  place-items: center;
+}
+
+.time-value {
+  font-size: clamp(2.1rem, 6vw, 3.1rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #2d2f3a;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2.2rem;
+}
+
+.btn {
+  border-radius: 999px;
+  padding: 0.82rem 1.55rem;
+  min-width: 6.8rem;
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1;
+  font-family: inherit;
+  cursor: default;
+}
+
+.btn-primary {
+  border: 0;
+  color: #fbfbff;
+  background: linear-gradient(140deg, #7281ef, #5c53b8);
+}
+
+.btn-secondary {
+  border: 3px solid var(--accent);
+  color: var(--accent);
+  background: transparent;
+}
+
+.progress-card {
+  background: var(--panel-bg);
+  border-radius: 16px;
+  padding: 1.15rem 1.35rem 1rem;
+}
+
+.progress-card h2 {
+  margin: 0 0 1.05rem;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.progress-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+  text-align: center;
+}
+
+.progress-item {
+  margin: 0;
+}
+
+.progress-value {
+  margin: 0;
+  color: var(--accent);
+  font-size: clamp(1.8rem, 5vw, 2.45rem);
+  font-weight: 800;
+}
+
+.progress-label {
+  margin: 0.2rem 0 0;
+  color: #4f5161;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+@media (max-width: 520px) {
+  .timer-card {
+    padding: 1.25rem 1rem 1rem;
+    border-radius: 18px;
+  }
+
+  .card-header {
+    margin-bottom: 1.6rem;
+  }
+
+  .window-actions {
+    gap: 0.7rem;
+  }
+
+  .mode-label {
+    font-size: 1.1rem;
+  }
+
+  .btn {
+    font-size: 1.3rem;
+    min-width: 5.8rem;
+  }
+
+  .progress-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .progress-label {
+    font-size: 0.95rem;
+  }
+}
